@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-slate-100 text-slate-800 antialiased;
+  }
+
+  main {
+    @apply px-4 py-10;
+  }
+
+  h2 {
+    @apply text-2xl md:text-3xl font-semibold tracking-tight text-slate-900;
+  }
+
+  p {
+    @apply text-slate-600;
+  }
+
+  a {
+    @apply text-emerald-600 hover:text-emerald-700;
+  }
+
+  label {
+    @apply text-sm font-medium text-slate-700;
+  }
+
+  input,
+  textarea,
+  select {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm shadow-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-100;
+  }
+}
+
+@layer components {
+  .bg-gray-400 {
+    @apply bg-gradient-to-br from-slate-100 via-emerald-50 to-slate-200;
+  }
+
+  main > div {
+    @apply w-full;
+  }
+
+  form.mt-8 {
+    @apply w-full max-w-md mx-auto bg-white/90 backdrop-blur border border-slate-200 rounded-2xl p-8 shadow-[0_20px_60px_-30px_rgba(2,6,23,0.5)];
+  }
+
+  form.mt-8 .space-y-5 {
+    @apply space-y-4;
+  }
+
+  .flex.items-center.justify-center {
+    @apply flex-col gap-6 py-10;
+  }
+
+  .flex.items-center.justify-center > .mx-auto.w-full.max-w-lg {
+    @apply w-full max-w-md bg-white/90 border border-slate-200 rounded-2xl p-8 shadow-[0_20px_60px_-30px_rgba(2,6,23,0.5)];
+  }
+
+  .flex.items-center.justify-center > form {
+    @apply w-full max-w-md bg-white/90 border border-slate-200 rounded-2xl p-8 shadow-[0_20px_60px_-30px_rgba(2,6,23,0.5)];
+  }
+
+  .flex.items-center.justify-center > p {
+    @apply text-sm text-slate-500;
+  }
+
+  .w-full.py-8 {
+    @apply mx-auto max-w-6xl;
+  }
+
+  .w-full.py-8 > .flex.flex-wrap {
+    @apply gap-6;
+  }
+
+  .p-2.w-1/4 {
+    @apply w-full sm:w-1/2 lg:w-1/3 p-0;
+  }
+
+  .p-2.w-1/4 > a {
+    @apply block h-full;
+  }
+
+  .p-2.w-1/4 > a > div {
+    @apply h-full overflow-hidden rounded-2xl border border-slate-200 bg-white/90 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg;
+  }
+
+  .p-2.w-1/4 > a > div > div {
+    @apply overflow-hidden;
+  }
+
+  .p-2.w-1/4 img {
+    @apply w-full aspect-[4/3] object-cover transition duration-300;
+  }
+
+  .p-2.w-1/4 > a:hover img {
+    @apply scale-[1.03];
+  }
+
+  .p-2.w-1/4 h2 {
+    @apply px-4 pb-4 pt-3 text-lg font-semibold text-slate-900;
+  }
+}

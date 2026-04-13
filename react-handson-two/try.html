@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const authentication = false;
+      const authStatus = true;
+
+      if (authentication && authStatus) {
+        console.log("Go to home");
+      } else if (authentication && !authStatus) {
+        console.log("Go to Login both false");
+      } else if (!authStatus && authentication) {
+        console.log("auth status false authencitaction ture");
+      } else if (!authentication && authStatus) {
+        console.log("authenticaion false auth true");
+      }
+    </script>
+  </body>
+</html>
